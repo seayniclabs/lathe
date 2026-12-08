@@ -17,7 +17,7 @@ jobs:
       - name: System programs (macOS)
         if: runner.os == 'macOS'
         run: brew install ffmpeg tesseract ghostscript
-      - uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       - run: uv venv -p ${{ matrix.python }} && uv pip install -e '.[dev]'
       - run: .venv/bin/pytest -q
       - name: Skills have license, source and author
